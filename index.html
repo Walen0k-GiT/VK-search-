@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VK Search</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body data-theme="light">
+    <div class="theme-switcher">
+        <button class="theme-btn active" data-theme="light">☀️ Светлая</button>
+        <button class="theme-btn" data-theme="dark">🌙 Тёмная</button>
+        <button class="theme-btn" data-theme="blue">🔵 Синяя</button>
+    </div>
+
+    <div class="header">
+        <div class="logo">
+            <div class="logo-icon">VK</div>
+            <div class="logo-text">VK Search</div>
+        </div>
+        <div class="weather-time">
+            <div class="weather">
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+                <div id="weather">Загрузка погоды...</div>
+            </div>
+            <div class="time">
+                <div class="time-icon">🕒</div>
+                <div id="time">--:--</div>
+            </div>
+            <div class="location">
+                <div class="location-icon">📍</div>
+                <div id="location">Определение...</div>
+            </div>
+        </div>
+        <div class="security">
+            <div class="security-icon">🔒</div>
+            <div>Защищённое соединение</div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="search-container">
+            <div class="search-box">
+                <select class="search-select" id="searchEngine">
+                    <option value="yandex">Yandex</option>
+                    <option value="google">Google</option>
+                    <option value="bing">Bing</option>
+                    <option value="vk">VK</option>
+                    <option value="answers">Ответы Mail.ru</option>
+                </select>
+                <input type="text" class="search-input" id="searchInput" placeholder="Введите запрос...">
+                <button class="search-button" id="searchButton">
+                    <span>Найти</span>
+                </button>
+            </div>
+            <div class="search-engines">
+                <div class="engine active" data-engine="yandex">
+                    <div class="engine-icon">Y</div>
+                    <span>Yandex</span>
+                </div>
+                <div class="engine" data-engine="google">
+                    <div class="engine-icon">G</div>
+                    <span>Google</span>
+                </div>
+                <div class="engine" data-engine="bing">
+                    <div class="engine-icon">B</div>
+                    <span>Bing</span>
+                </div>
+                <div class="engine" data-engine="vk">
+                    <div class="engine-icon">V</div>
+                    <span>VK</span>
+                </div>
+                <div class="engine" data-engine="answers">
+                    <div class="engine-icon">@</div>
+                    <span>Ответы Mail.ru</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="favorites-container">
+            <div class="section-title">
+                <div class="section-title-icon">★</div>
+                <span>Избранное</span>
+            </div>
+            <div class="favorites-grid">
+                <div class="favorite-item" data-url="https://vk.com">
+                    <div class="favorite-icon vk">VK</div>
+                    <div class="favorite-name">VK</div>
+                </div>
+                <div class="favorite-item" data-url="https://gosuslugi.ru">
+                    <div class="favorite-icon gosuslugi">ГУ</div>
+                    <div class="favorite-name">Госуслуги</div>
+                </div>
+                <div class="favorite-item" data-url="https://rutube.ru">
+                    <div class="favorite-icon rutube">R</div>
+                    <div class="favorite-name">Rutube</div>
+                </div>
+                <div class="favorite-item" data-url="https://zen.yandex.ru">
+                    <div class="favorite-icon yandex-dzen">Д</div>
+                    <div class="favorite-name">Yandex Дзен</div>
+                </div>
+                <div class="favorite-item" data-url="https://yandex.ru">
+                    <div class="favorite-icon yandex">Я</div>
+                    <div class="favorite-name">Yandex</div>
+                </div>
+                <div class="favorite-item" data-url="https://vkplay.ru">
+                    <div class="favorite-icon vk-play">P</div>
+                    <div class="favorite-name">VK Play</div>
+                </div>
+                <div class="favorite-item" data-url="https://mail.ru">
+                    <div class="favorite-icon mail">M</div>
+                    <div class="favorite-name">Mail.ru</div>
+                </div>
+                <div class="favorite-item" data-url="https://otvet.mail.ru">
+                    <div class="favorite-icon answers">?</div>
+                    <div class="favorite-name">Ответы Mail.ru</div>
+                </div>
+                <div class="favorite-item" data-url="https://gigachat.ru">
+                    <div class="favorite-icon gigachat">G</div>
+                    <div class="favorite-name">GigaChat</div>
+                </div>
+                <div class="favorite-item" data-url="https://max.one">
+                    <div class="favorite-icon max">M</div>
+                    <div class="favorite-name">Max</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Определяем ваше местоположение...</div>
+    </div>
+
+    <div class="footer">
+        VK Search &copy; 2025 | Все права защищены
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
